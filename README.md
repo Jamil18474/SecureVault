@@ -5,8 +5,8 @@ Gestionnaire de mots de passe sécurisé en ligne de commande avec chiffrement A
 🚀 Installation
 
 ```bash
-git clone https://github.com/Jamil18474/SecureVault-Rust.git
-cd SecureVault-Rust
+git clone https://github.com/Jamil18474/SecureVault.git
+cd SecureVault
 cargo build --release
 ```
 
